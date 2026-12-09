@@ -17,7 +17,7 @@ Parte 2: Propósito del proyecto
 
 El objetivo principal de esta página web será educar a los visitantes de algunos de los animales que se pueden encontrar en Puerto Rico y además la página busca causar una reacción en el visitante según si están de acuerdo con mis elecciones de los animales bellos en la isla.
 
-Update: Aqui esta la pagina publicada:
+Update: Aqui esta la pagina publicada: https://cat-noon.github.io/Breve-enciclopedia-Animal/
  
 
 Parte 3: Audiencia meta (público objetivo) 
